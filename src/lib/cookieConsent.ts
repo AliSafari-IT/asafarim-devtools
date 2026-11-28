@@ -7,7 +7,8 @@ export interface ConsentRecord {
 }
 
 export const CONSENT_STORAGE_KEY = 'asafarim-devtools-cookie-consent'
-export const CONSENT_VERSION = 1
+// 2: Umami page-view analytics added (2026-11-28), so everyone is asked again.
+export const CONSENT_VERSION = 2
 export const CONSENT_UPDATED_EVENT = 'asafarim-devtools-cookie-consent-updated'
 
 export function getConsent(): ConsentRecord | null {

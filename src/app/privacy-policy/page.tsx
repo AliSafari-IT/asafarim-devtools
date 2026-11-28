@@ -2,7 +2,7 @@ import type { Metadata } from 'next'
 import LegalPageLayout from '@/components/LegalPageLayout'
 import { SITE_URL, SITE_NAME } from '@/lib/seo'
 
-const LAST_UPDATED = '2026-08-01'
+const LAST_UPDATED = '2026-11-28'
 
 export const metadata: Metadata = {
   title: 'Privacy Policy',
@@ -55,9 +55,20 @@ export default function PrivacyPolicyPage() {
         <li>Pages visited, referring URL, and timestamps</li>
       </ul>
       <p>
-        We do not use this data for profiling, advertising, or first-party analytics. We do not
-        currently run any analytics, advertising, or tracking scripts (e.g. Google Analytics,
-        Meta Pixel) on this Site.
+        We do not use this data for profiling or advertising, and we run no advertising or
+        tracking scripts (e.g. Google Analytics, Meta Pixel) on this Site.
+      </p>
+      <h3>3.2a Page-view statistics (Umami, only with your consent)</h3>
+      <p>
+        If you choose &quot;Accept all&quot; in the cookie banner, we count page views with{' '}
+        <a href="https://umami.is/privacy">Umami Cloud</a>, a cookie-less analytics service, in its EU
+        region. For each page view it receives the page address and title, the referring site, your
+        browser, operating system, device type, screen size and language, and your country derived
+        from your IP address. Umami sets no cookie and does not store your IP address; it cannot
+        follow you across websites. We use these statistics only to see which pages are read. The
+        legal basis is your consent (GDPR art. 6(1)(a)); choose &quot;Necessary only&quot; at any
+        time, via the cookie icon, to stop it. No page view is sent before you choose, or when your
+        browser sends &quot;Do Not Track&quot;.
       </p>
       <h3>3.3 Local storage / cookie preference</h3>
       <p>
@@ -99,7 +110,8 @@ export default function PrivacyPolicyPage() {
       <p>
         We do not sell, rent, or trade personal data. We use third-party infrastructure providers
         (hosting, DNS, and TLS/reverse proxy services) solely to operate the Site; these providers
-        may process technical data strictly as data processors on our behalf.
+        may process technical data strictly as data processors on our behalf. With your consent,
+        Umami Cloud processes page-view statistics on our behalf (see section 3.2a).
       </p>
 
       <h2>8. International Data Transfers</h2>
