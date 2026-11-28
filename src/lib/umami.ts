@@ -19,7 +19,21 @@ export function umamiWebsiteId(env: Record<string, string | undefined> = process
   return id || null
 }
 
-/** Defines the hook in the browser: the payload when the visitor chose "Accept all", otherwise null (no send). */
-export const UMAMI_BEFORE_SEND_SCRIPT = `window.${UMAMI_BEFORE_SEND}=function(t,p){try{var c=JSON.parse(localStorage.getItem(${JSON.stringify(
-  CONSENT_STORAGE_KEY,
-)})||'null');return c&&c.version===${CONSENT_VERSION}&&c.choice==='accepted'?p:null}catch(e){return null}};`
+/**
+ * Defines the hook in the browser: the payload when the visitor chose "Accept all", otherwise null (no send).
+ * A plain literal (no values spliced into code); the key and version must match lib/cookieConsent.ts, which the
+ * check below enforces in development.
+ */
+export const UMAMI_BEFORE_SEND_SCRIPT =
+  "window.devtoolsUmamiBeforeSend=function(t,p){try{var c=JSON.parse(localStorage.getItem('asafarim-devtools-cookie-consent')||'null');return c&&c.version===2&&c.choice==='accepted'?p:null}catch(e){return null}};"
+
+if (
+  process.env.NODE_ENV !== 'production' &&
+  !(
+    UMAMI_BEFORE_SEND_SCRIPT.startsWith(`window.${UMAMI_BEFORE_SEND}=`) &&
+    UMAMI_BEFORE_SEND_SCRIPT.includes(`'${CONSENT_STORAGE_KEY}'`) &&
+    UMAMI_BEFORE_SEND_SCRIPT.includes(`c.version===${CONSENT_VERSION}&&`)
+  )
+) {
+  throw new Error('lib/umami.ts: UMAMI_BEFORE_SEND_SCRIPT is out of step with lib/cookieConsent.ts')
+}
