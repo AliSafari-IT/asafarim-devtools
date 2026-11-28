@@ -54,8 +54,10 @@ export default function CookieConsent() {
             <p className="text-xs text-slate-400 leading-relaxed">
               We use only strictly necessary local storage to remember your preferences. This site
               embeds live demo pages hosted on third-party domains (GitHub Pages) inside sandboxed
-              iframes, which may set their own cookies under their own privacy policies. We do not
-              use first-party analytics, advertising, or tracking cookies. Read our{' '}
+              iframes, which may set their own cookies under their own privacy policies. With
+              &quot;Accept all&quot; we also count page views with Umami, a cookie-less analytics
+              service; &quot;Necessary only&quot; turns that off. We use no advertising or tracking
+              cookies. Read our{' '}
               <Link href="/cookie-policy" className="text-blue-400 hover:text-blue-300 underline">
                 Cookie Policy
               </Link>{' '}

@@ -2,7 +2,7 @@ import type { Metadata } from 'next'
 import LegalPageLayout from '@/components/LegalPageLayout'
 import { SITE_URL, SITE_NAME } from '@/lib/seo'
 
-const LAST_UPDATED = '2026-08-01'
+const LAST_UPDATED = '2026-11-28'
 
 export const metadata: Metadata = {
   title: 'Cookie Policy',
@@ -37,12 +37,15 @@ export default function CookiePolicyPage() {
         This is strictly necessary for the Site to function as intended and does not require
         consent under the ePrivacy Directive.
       </p>
-      <h3>2.2 Analytics / marketing cookies</h3>
+      <h3>2.2 Analytics (Umami, only with your consent)</h3>
       <p>
-        <strong>We do not currently use any analytics, advertising, or marketing cookies.</strong>{' '}
-        No first-party tracking scripts (e.g. Google Analytics, Meta Pixel, Hotjar) are loaded on
-        this Site. If this changes in the future, we will update this policy and request your
-        consent via the cookie banner before any such cookies are set.
+        <strong>We use no analytics, advertising, or marketing cookies.</strong> The Site loads the
+        script of <a href="https://umami.is/privacy">Umami Cloud</a>, a cookie-less page-view
+        counter, but it sends a page view only after you choose &quot;Accept all&quot; in the cookie
+        banner, and never when your browser sends &quot;Do Not Track&quot;. Umami sets no cookie and
+        writes nothing to your device. No other tracking scripts (e.g. Google Analytics, Meta Pixel,
+        Hotjar) are loaded. What Umami receives is described in our{' '}
+        <a href="/privacy-policy">Privacy Policy</a>.
       </p>
       <h3>2.3 Third-party cookies via embedded demos</h3>
       <p>
@@ -76,16 +79,15 @@ export default function CookiePolicyPage() {
 
       <h2>5. Do Not Track</h2>
       <p>
-        As we do not use tracking cookies, there is currently no behavioural tracking for the
-        &quot;Do Not Track&quot; browser signal to disable. We respect the intent of this signal
-        and will not introduce tracking without updating this policy and requesting fresh consent.
+        We use no tracking cookies. If your browser sends the &quot;Do Not Track&quot; signal, no
+        page view is sent to Umami, even after &quot;Accept all&quot;.
       </p>
 
       <h2>6. Changes to This Policy</h2>
       <p>
         We may update this Cookie Policy as the Site evolves. Any material change — such as the
         introduction of analytics — will be reflected here and will trigger a renewed consent
-        prompt.
+        prompt, as the November 2026 addition of Umami did.
       </p>
 
       <h2>7. Contact</h2>

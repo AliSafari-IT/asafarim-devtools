@@ -3,6 +3,7 @@ import { Geist, Geist_Mono } from 'next/font/google'
 import './globals.css'
 import AppShell from '@/components/AppShell'
 import CookieConsent from '@/components/CookieConsent'
+import Umami from '@/components/Umami'
 import {
   SITE_URL,
   SITE_NAME,
@@ -110,6 +111,7 @@ export default function RootLayout({
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(websiteJsonLd) }}
         />
+        <Umami />
       </head>
       <body
         className={`${geistSans.variable} ${geistMono.variable} antialiased bg-slate-950 text-slate-100`}
