@@ -2,7 +2,7 @@ import type { Metadata } from 'next'
 import LegalPageLayout from '@/components/LegalPageLayout'
 import { SITE_URL, SITE_NAME } from '@/lib/seo'
 
-const LAST_UPDATED = '2026-11-28'
+const LAST_UPDATED = '2026-11-29'
 
 export const metadata: Metadata = {
   title: 'Privacy Policy',
@@ -61,8 +61,8 @@ export default function PrivacyPolicyPage() {
       <h3>3.2a Page-view statistics (Umami, only with your consent)</h3>
       <p>
         If you choose &quot;Accept all&quot; in the cookie banner, we count page views with{' '}
-        <a href="https://umami.is/privacy">Umami Cloud</a>, a cookie-less analytics service, in its EU
-        region. For each page view it receives the page address and title, the referring site, your
+        <a href="https://umami.is">Umami</a>, a cookie-less analytics service that we run on our own
+        server (analytics.asafarim.site) in the EU; the statistics are not shared with anyone. For each page view it receives the page address and title, the referring site, your
         browser, operating system, device type, screen size and language, and your country derived
         from your IP address. Umami sets no cookie and does not store your IP address; it cannot
         follow you across websites. We use these statistics only to see which pages are read. The
@@ -111,7 +111,8 @@ export default function PrivacyPolicyPage() {
         We do not sell, rent, or trade personal data. We use third-party infrastructure providers
         (hosting, DNS, and TLS/reverse proxy services) solely to operate the Site; these providers
         may process technical data strictly as data processors on our behalf. With your consent,
-        Umami Cloud processes page-view statistics on our behalf (see section 3.2a).
+        page-view statistics are kept on our own Umami server (see section 3.2a); no analytics
+        provider receives them.
       </p>
 
       <h2>8. International Data Transfers</h2>

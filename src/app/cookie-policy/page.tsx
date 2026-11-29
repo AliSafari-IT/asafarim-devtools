@@ -2,7 +2,7 @@ import type { Metadata } from 'next'
 import LegalPageLayout from '@/components/LegalPageLayout'
 import { SITE_URL, SITE_NAME } from '@/lib/seo'
 
-const LAST_UPDATED = '2026-11-28'
+const LAST_UPDATED = '2026-11-29'
 
 export const metadata: Metadata = {
   title: 'Cookie Policy',
@@ -40,8 +40,8 @@ export default function CookiePolicyPage() {
       <h3>2.2 Analytics (Umami, only with your consent)</h3>
       <p>
         <strong>We use no analytics, advertising, or marketing cookies.</strong> The Site loads the
-        script of <a href="https://umami.is/privacy">Umami Cloud</a>, a cookie-less page-view
-        counter, but it sends a page view only after you choose &quot;Accept all&quot; in the cookie
+        script of <a href="https://umami.is">Umami</a>, a cookie-less page-view counter that we run
+        on our own server (analytics.asafarim.site), but it sends a page view only after you choose &quot;Accept all&quot; in the cookie
         banner, and never when your browser sends &quot;Do Not Track&quot;. Umami sets no cookie and
         writes nothing to your device. No other tracking scripts (e.g. Google Analytics, Meta Pixel,
         Hotjar) are loaded. What Umami receives is described in our{' '}

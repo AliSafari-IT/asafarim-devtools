@@ -6,7 +6,7 @@ import {
   umamiWebsiteId,
 } from '@/lib/umami'
 
-/** Umami Cloud page views, sent only with analytics consent (lib/umami.ts). Server-rendered into <head>. */
+/** Umami page views (analytics.asafarim.site), sent only with analytics consent (lib/umami.ts). Server-rendered into <head>. */
 export default function Umami() {
   const websiteId = umamiWebsiteId()
   if (!websiteId) return null
