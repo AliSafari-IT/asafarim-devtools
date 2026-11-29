@@ -1,15 +1,15 @@
 import { CONSENT_STORAGE_KEY, CONSENT_VERSION } from './cookieConsent'
 
 /**
- * Umami Cloud page views (the shared "ASafariM" website). Cookie-less, but the cookie policy promises
+ * Page views on our own Umami at analytics.asafarim.site (the "ASafariM DevTools" website). Cookie-less, but the cookie policy promises
  * analytics only with consent, so a page view is sent only after "Accept all" in the cookie banner:
  * the tracker's data-before-send hook reads the stored choice before every send. Do Not Track is honoured
  * too. Production builds only, and only on asafarim.be (data-domains).
  *
  * UMAMI_WEBSITE_ID overrides the website id; an empty value turns it off.
  */
-export const UMAMI_SCRIPT_URL = 'https://cloud.umami.is/script.js'
-export const DEFAULT_UMAMI_WEBSITE_ID = 'e7efaf01-0f6e-466a-98d5-05cd9bf580e5'
+export const UMAMI_SCRIPT_URL = 'https://analytics.asafarim.site/script.js'
+export const DEFAULT_UMAMI_WEBSITE_ID = '2ffe0686-ad5b-4854-9a55-f426021f4e2c'
 export const UMAMI_DOMAINS = 'asafarim.be,www.asafarim.be'
 export const UMAMI_BEFORE_SEND = 'devtoolsUmamiBeforeSend'
 
