@@ -35,6 +35,18 @@ export const CATEGORIES: CategoryDef[] = [
 
 export const PACKAGES: PackageMeta[] = [
   {
+    slug: 'app-dock',
+    name: '@asafarim/app-dock',
+    version: '0.2.1',
+    description: 'A floating, categorized dock of app logos for React, with tooltips, independent scrolling, keyboard access and CSS variable theming.',
+    category: 'UI Components',
+    npmUrl: 'https://www.npmjs.com/package/@asafarim/app-dock',
+    githubUrl: 'https://github.com/AliSafari-IT/asafarim-packages',
+    demoUrl: 'https://alisafari-it.github.io/asafarim-packages/app-dock/',
+    keywords: ['dock', 'app-switcher', 'app-launcher', 'navigation', 'react', 'nextjs'],
+    install: 'pnpm add @asafarim/app-dock',
+  },
+  {
     slug: 'qr-studio',
     name: '@asafarim/qr-studio',
     version: '1.4.1',
@@ -50,7 +62,7 @@ export const PACKAGES: PackageMeta[] = [
   {
     slug: 'dd-menu',
     name: '@asafarim/dd-menu',
-    version: '1.5.0',
+    version: '1.5.1',
     description: 'A minimal, elegant dropdown menu React component with recursive nesting, multiple themes, custom triggers, keyboard navigation, and accessibility support.',
     category: 'UI Components',
     npmUrl: 'https://www.npmjs.com/package/@asafarim/dd-menu',
@@ -74,7 +86,7 @@ export const PACKAGES: PackageMeta[] = [
   {
     slug: 'progress-bars',
     name: '@asafarim/progress-bars',
-    version: '1.3.0',
+    version: '0.7.3',
     description: 'Responsive, customisable React progress bar components built on top of ASafariM design tokens.',
     category: 'UI Components',
     npmUrl: 'https://www.npmjs.com/package/@asafarim/progress-bars',
@@ -86,7 +98,7 @@ export const PACKAGES: PackageMeta[] = [
   {
     slug: 'changelog-timeline',
     name: '@asafarim/changelog-timeline',
-    version: '0.6.0',
+    version: '0.9.1',
     description: 'Responsive, paginated vertical changelog timeline using ASafariM design tokens.',
     category: 'UI Components',
     npmUrl: 'https://www.npmjs.com/package/@asafarim/changelog-timeline',
@@ -98,7 +110,7 @@ export const PACKAGES: PackageMeta[] = [
   {
     slug: 'navigation',
     name: '@asafarim/navigation',
-    version: '0.2.3',
+    version: '0.4.2',
     description: 'Reusable, framework-agnostic React navigation components (navbar, sidebar, drawer, dropdown) for ASafariM apps and beyond.',
     category: 'UI Components',
     npmUrl: 'https://www.npmjs.com/package/@asafarim/navigation',
@@ -134,7 +146,7 @@ export const PACKAGES: PackageMeta[] = [
   {
     slug: 'country-language-selector',
     name: '@asafarim/country-language-selector',
-    version: '0.5.2',
+    version: '0.5.3',
     description: 'A modern, accessible, reusable React + TypeScript country & language selector for navbars.',
     category: 'UI Components',
     npmUrl: 'https://www.npmjs.com/package/@asafarim/country-language-selector',
@@ -146,7 +158,7 @@ export const PACKAGES: PackageMeta[] = [
   {
     slug: 'booking-calendar',
     name: '@asafarim/booking-calendar',
-    version: '0.4.1',
+    version: '0.5.4',
     description: 'Google Calendar-style booking UI for scheduling and appointment management.',
     category: 'UI Components',
     npmUrl: 'https://www.npmjs.com/package/@asafarim/booking-calendar',
@@ -158,7 +170,7 @@ export const PACKAGES: PackageMeta[] = [
   {
     slug: 'project-card',
     name: '@asafarim/project-card',
-    version: '1.5.0',
+    version: '1.5.2',
     description: 'A React component for displaying project cards with title, image, description, tech stack, and links.',
     category: 'UI Components',
     npmUrl: 'https://www.npmjs.com/package/@asafarim/project-card',
@@ -170,7 +182,7 @@ export const PACKAGES: PackageMeta[] = [
   {
     slug: 'paginated-project-grid',
     name: '@asafarim/paginated-project-grid',
-    version: '1.5.1',
+    version: '1.6.1',
     description: 'A responsive React component for displaying paginated project cards with built-in search functionality.',
     category: 'UI Components',
     npmUrl: 'https://www.npmjs.com/package/@asafarim/paginated-project-grid',
@@ -182,7 +194,7 @@ export const PACKAGES: PackageMeta[] = [
   {
     slug: 'display-code',
     name: '@asafarim/display-code',
-    version: '1.1.0',
+    version: '1.2.2',
     description: 'A React component for displaying syntax-highlighted code blocks with copy functionality and theme support.',
     category: 'UI Components',
     npmUrl: 'https://www.npmjs.com/package/@asafarim/display-code',
@@ -194,7 +206,7 @@ export const PACKAGES: PackageMeta[] = [
   {
     slug: 'password-checklist',
     name: '@asafarim/password-checklist',
-    version: '1.1.0',
+    version: '1.1.2',
     description: 'A robust, fully-typed React component and headless hook to display password strength rules in real time.',
     category: 'UI Components',
     npmUrl: 'https://www.npmjs.com/package/@asafarim/password-checklist',
@@ -313,7 +325,7 @@ export const PACKAGES: PackageMeta[] = [
   {
     slug: 'markdown-utils',
     name: '@asafarim/markdown-utils',
-    version: '1.3.3',
+    version: '1.4.1',
     description: 'Utility functions for markdown processing, metadata extraction, and content parsing.',
     category: 'Markdown & Docs',
     npmUrl: 'https://www.npmjs.com/package/@asafarim/markdown-utils',
@@ -325,7 +337,7 @@ export const PACKAGES: PackageMeta[] = [
   {
     slug: 'md-file-explorer',
     name: '@asafarim/md-file-explorer',
-    version: '1.0.1',
+    version: '1.2.4',
     description: 'A TypeScript package for recursively exploring markdown files and folders with lazy loading capabilities.',
     category: 'Markdown & Docs',
     npmUrl: 'https://www.npmjs.com/package/@asafarim/md-file-explorer',
@@ -339,7 +351,7 @@ export const PACKAGES: PackageMeta[] = [
   {
     slug: 'envage',
     name: '@asafarim/envage',
-    version: '0.4.2',
+    version: '0.5.3',
     description: 'Secure, age-based encryption/decryption for .env files across multiple environments and monorepo app folders.',
     category: 'CLI Tools',
     npmUrl: 'https://www.npmjs.com/package/@asafarim/envage',
@@ -398,13 +410,24 @@ export const PACKAGES: PackageMeta[] = [
   {
     slug: 'appsafe-cli',
     name: '@asafarim/appsafe-cli',
-    version: '0.3.1',
+    version: '0.5.0',
     description: 'Config-driven local file and folder encryption CLI for AppSafe.',
     category: 'CLI Tools',
     npmUrl: 'https://www.npmjs.com/package/@asafarim/appsafe-cli',
     githubUrl: 'https://github.com/AliSafari-IT/asafarim-appsafe',
     keywords: ['encryption', 'files', 'folders', 'security', 'cli'],
     install: 'pnpm add -g @asafarim/appsafe-cli',
+  },
+  {
+    slug: 'setup-data',
+    name: 'setup-data',
+    version: '0.4.0',
+    description: 'A tool for populating database tables with real or mock data, through MySQL or a REST API.',
+    category: 'CLI Tools',
+    npmUrl: 'https://www.npmjs.com/package/setup-data',
+    githubUrl: 'https://github.com/AliSafari-IT/setup-data',
+    keywords: ['database', 'mock', 'data', 'mysql', 'faker', 'testing'],
+    install: 'pnpm add setup-data',
   },
 
   // ─── Shared Libraries ─────────────────────────────────────────────────
@@ -446,8 +469,8 @@ export const PACKAGES: PackageMeta[] = [
   {
     slug: 'appsafe',
     name: '@asafarim/appsafe',
-    version: '0.4.0',
-    description: 'Browser-native password-based AES-256-GCM encryption for files and data.',
+    version: '0.5.0',
+    description: 'Browser-native AES-256-GCM encryption for files and data, with password or public-key modes.',
     category: 'Shared Libraries',
     npmUrl: 'https://www.npmjs.com/package/@asafarim/appsafe',
     githubUrl: 'https://github.com/AliSafari-IT/asafarim-appsafe',
